@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MiniShop — E-commerce Demo</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">MiniShop</a>
+      <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn">🔍</button>
+        <button class="icon-btn">❤</button>
+        <button class="cart-btn">🛒 <span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Trend-setting products, great prices</h1>
+        <p>Fast delivery • Easy returns • Secure payments</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#products">Shop Now</a>
+          <a class="btn ghost" href="#about">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://picsum.photos/seed/hero/800/600" alt="Hero product display">
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories container">
+    <div class="section-heading">
+      <h2>Top Categories</h2>
+      <p>Discover by category</p>
+    </div>
+    <div class="category-grid">
+      <div class="category-card">
+        <img src="https://picsum.photos/seed/cat1/400/300" alt="">
+        <h3>Electronics</h3>
+      </div>
+      <div class="category-card">
+        <img src="https://picsum.photos/seed/cat2/400/300" alt="">
+        <h3>Clothing</h3>
+      </div>
+      <div class="category-card">
+        <img src="https://picsum.photos/seed/cat3/400/300" alt="">
+        <h3>Home</h3>
+      </div>
+      <div class="category-card">
+        <img src="https://picsum.photos/seed/cat4/400/300" alt="">
+        <h3>Accessories</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products container">
+    <div class="section-heading">
+      <h2>Featured Products</h2>
+      <p>Popular this week</p>
+    </div>
+
+    <div class="product-grid">
+      <!-- Product Card (repeat) -->
+      <article class="product-card">
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/p1/600/400" alt="Product 1">
+          <button class="wish">❤</button>
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Wireless Headphones</h3>
+          <p class="product-desc">Comfort-fit, noise cancelling.</p>
+          <div class="product-row">
+            <div class="price">₹2,199</div>
+            <button class="btn small">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/p2/600/400" alt="Product 2">
+          <button class="wish">❤</button>
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Classic Sneakers</h3>
+          <p class="product-desc">Stylish & comfortable for daily wear.</p>
+          <div class="product-row">
+            <div class="price">₹3,499</div>
+            <button class="btn small">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/p3/600/400" alt="Product 3">
+          <button class="wish">❤</button>
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Minimal Lamp</h3>
+          <p class="product-desc">Warm LED, wooden base.</p>
+          <div class="product-row">
+            <div class="price">₹1,299</div>
+            <button class="btn small">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/p4/600/400" alt="Product 4">
+          <button class="wish">❤</button>
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Travel Backpack</h3>
+          <p class="product-desc">Water-resistant, multiple pockets.</p>
+          <div class="product-row">
+            <div class="price">₹2,799</div>
+            <button class="btn small">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about container">
+    <div class="about-grid">
+      <div>
+        <h2>About MiniShop</h2>
+        <p>MiniShop is a demo store — built to showcase a clean, modern e-commerce layout using only HTML & CSS. Integrate with your backend or add JavaScript to make it fully functional.</p>
+        <ul class="features">
+          <li>Fast UI</li>
+          <li>Responsive design</li>
+          <li>Easy to customize</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/about/800/600" alt="About">
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>MiniShop</h3>
+        <p>© <span id="year"></span> MiniShop. All rights reserved.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Links</h4>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>hello@minishop.example</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small JS: current year and simple cart count increment demo (purely illustrative)
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const cartCount = document.querySelector('.cart-count');
+    document.querySelectorAll('.btn.small').forEach(b => {
+      b.addEventListener('click', () => {
+        cartCount.textContent = Number(cartCount.textContent) + 1;
+        b.textContent = 'Added';
+        b.disabled = true;
+      });
+    });
+    // wish button toggle
+    document.querySelectorAll('.wish').forEach(w => {
+      w.addEventListener('click', () => {
+        w.classList.toggle('wished');
+      });
+    });
+  </script>
+</body>
+</html>
